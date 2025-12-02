@@ -17,7 +17,6 @@ read -r create_functions
 
 if [[ "$create_functions" == [yY] ]]; then
     mkdir -p "/functions"
-else
 fi
 
 clear
@@ -26,7 +25,6 @@ read -r open_editor
 
 if [[ "$open_editor" == [yY] ]]; then
     nano "$script_name.sh"
-else
 fi
 
 clear 
